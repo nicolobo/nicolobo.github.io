@@ -6,9 +6,14 @@ layout: default
 ## IE University
 
 ### Main lecturer
-
+- **International Political Economy** (2026-2027)
+  - Dual Degree in Economics & International Relations.
+- **Bachelor thesis supervision** (2026-2027)
+  - Bachelor in Economics.
+- **Economic History** (2026-2027)
+  - Dual Degree in Economics & International Relations, Bachelor in Economics.
 - **International Trade and Finance** (2025-2026)
-  - Dual Degree in Economics & International Relations
+  - Dual Degree in Economics & International Relations.
 
 ## UC3M
 
